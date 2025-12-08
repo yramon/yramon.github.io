@@ -1,6 +1,6 @@
 ## About me
 
-I'm currently working as a **ML Engineer at Loop Earplugs** and **teaching "Data Science for Business" at the Antwerp Management School** (Master in Management).
+I'm currently working as Machine Learning Engineer at Loop Earplugs. Also, I am teaching the course 'Data Science for Business' at the Antwerp Management School.
 
 Previously, I worked as a consultant at QuantumBlack (AI by McKinsey), designing and implementing advanced analytics solutions across various industries, topics, and countries.
 
