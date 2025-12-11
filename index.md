@@ -29,7 +29,7 @@ Before McKinsey, I've obtained my PhD in Data Science from the University of Ant
     </div>
     <div>
       <p><strong>Service-level-aware workforce optimization</strong><br/>
-      Implemented service-level constraints (e.g. average wait time &lt; 60 sec) in an optimization model for workforce planning. Integrated into QuantumBlack's Frontline.AI package.</p>
+      Implemented service-level constraints (e.g. average wait time &lt; 60 sec) in an optimization model for workforce planning. Integrated into QuantumBlack's Frontline.ai package.</p>
       <a href="https://www.mckinsey.com/capabilities/quantumblack/labs/our-products" target="_blank">Read more about Frontline.ai →</a>
     </div>
   </div>
