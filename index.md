@@ -1,10 +1,10 @@
 ## About me
 
-I'm currently working as Machine Learning Engineer at Loop Earplugs. Also, I am teaching the course 'Data Science for Business' at the Antwerp Management School.
+I'm currently working as ML Engineer at ML6. Also, I am teaching the course 'Data Science for Business' at the Antwerp Management School as part of the Master in Management program.
 
-Previously, I worked as a consultant at QuantumBlack (AI by McKinsey), designing and implementing advanced analytics solutions across various industries, topics, and countries.
+Previously, I worked as ML Engineer at Loop Earplugs (2024-26), and as consultant at QuantumBlack (2022-24), where I've been designing and implementing advanced analytics solutions across various industries, topics, and countries.
 
-Before McKinsey, I've obtained my PhD in Data Science from the University of Antwerp (fellowship granted by the [Research Foundation-Flanders](https://www.fwo.be/en/the-fwo/){:target="_blank"}), with [Prof. David Martens](https://www.uantwerpen.be/nl/personeel/david-martens/){:target="_blank"} as my supervisor. In my research, I've contributed to the field of Explainable AI by developing new methods to explain black-box AI models that are trained on big human behavioral data (think of web browsing data, GPS locations, financial transactions, social media data,...).
+Before gaining industry experience, I've obtained my PhD in Data Science from the University of Antwerp (fellowship granted by the [Research Foundation-Flanders](https://www.fwo.be/en/the-fwo/){:target="_blank"}), with [Prof. David Martens](https://www.uantwerpen.be/nl/personeel/david-martens/){:target="_blank"} as my supervisor. In my research, I've contributed to the field of Explainable AI by developing new methods to explain black-box AI models that are trained on big human behavioral data (think of web browsing data, GPS locations, financial transactions, social media data,...).
 
 * [CV (June 2025)](https://yramon.github.io/files/CV_YRamon_EN-June2025-vF.pdf){:target="_blank"}
 * [Google Scholar](https://scholar.google.com/citations?hl=nl&user=CSPx20wAAAAJ&view_op=list_works&gmla=AJsN-F6Hd_YC8qIqErzyCDZCFFALYCRKElPI3VCEBAiTgiaxClmRU2Xt2ESY6afZKH6Ra0LUeD_om_wsN_qRXRlqgxsCj0A-9nRjswIXCCJNJVMFOqMxsw8){:target="_blank"} 
@@ -76,7 +76,7 @@ Before McKinsey, I've obtained my PhD in Data Science from the University of Ant
 
 </div>
 
-<br/><br/>
+<br/>
 
 ## Research Publications
 
