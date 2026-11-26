@@ -1,3 +1,8 @@
+---
+layout: default
+title: About me
+---
+
 ## About me
 
 I'm currently working as ML Engineer at ML6. Also, I am teaching the course 'Data Science for Business' at the Antwerp Management School as part of the Master in Management program.
@@ -10,70 +15,89 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
 * [LinkedIn](https://www.linkedin.com/in/yanou-ramon-aa2b1ab3/){:target="_blank"}
 
 ## Project Highlights
-<div style="display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; align-items: flex-start;">
 
-  <div style="flex: 0 0 45%; display: flex; flex-direction: column; gap: 8px;">
-    <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-      <img src="/img/demand.png" style="width: 100%; height: 100%; object-fit: cover;" />
-    </div>
-    <div>
-      <p><strong>AI-driven demand & supply planning</strong><br/>
-      Contributed to QuantumBlack's Frontline.ai module, an integrated demand & supply planning engine using time-series forecasting & optimization. Applied this solution across industries, from call center planning to energy tank maintenance.</p>
-    </div>
-  </div>
+<style>
+  .project-grid { display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; align-items: flex-start; }
+  .project-card { flex: 0 0 45%; cursor: pointer; text-align: center; background: none; border: 0; padding: 0; font: inherit; color: inherit; }
+  .project-card .thumb { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; }
+  .project-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+  .project-card:hover img, .project-card:focus-visible img { transform: scale(1.05); }
+  .project-card .title { display: block; margin-top: 8px; font-weight: bold; }
+  .project-details { display: none; }
+  #project-dialog { max-width: 560px; width: 90%; border: 0; border-radius: 10px; padding: 24px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+  #project-dialog::backdrop { background: rgba(0,0,0,.55); }
+  #project-dialog .close-btn { float: right; font-size: 28px; line-height: 1; background: none; border: 0; cursor: pointer; }
+  @media (max-width: 600px) { .project-card { flex: 0 0 100%; } }
+</style>
 
-  <div style="flex: 0 0 45%; display: flex; flex-direction: column; gap: 8px;">
-    <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-      <img src="/img/Calls.png" style="width: 100%; height: 100%; object-fit: cover;" />
+<div class="project-grid">
+  <button type="button" class="project-card">
+    <div class="thumb"><img src="/img/demand.png" alt="" /></div>
+    <span class="title">AI-driven demand & supply planning</span>
+    <div class="project-details">
+      <p>Contributed to QuantumBlack's Frontline.ai module, an integrated demand & supply planning engine using time-series forecasting & optimization. Applied this solution across industries, from call center planning to energy tank maintenance.</p>
     </div>
-    <div>
-      <p><strong>Service-level-aware workforce optimization</strong><br/>
-      Implemented service-level constraints (e.g. average wait time &lt; 60 sec) in an optimization model for workforce planning. Integrated into QuantumBlack's Frontline.ai package.</p>
+  </button>
+  <button type="button" class="project-card">
+    <div class="thumb"><img src="/img/Calls.png" alt="" /></div>
+    <span class="title">Service-level-aware workforce optimization</span>
+    <div class="project-details">
+      <p>Implemented service-level constraints (e.g. average wait time &lt; 60 sec) in an optimization model for workforce planning. Integrated into QuantumBlack's Frontline.ai package.</p>
       <a href="https://www.mckinsey.com/capabilities/quantumblack/labs/our-products" target="_blank">Read more about Frontline.ai →</a>
     </div>
-  </div>
-
-  <div style="flex: 0 0 45%; display: flex; flex-direction: column; gap: 8px;">
-    <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-      <img src="/img/AIAdsLoop.png" style="width: 100%; height: 100%; object-fit: cover;" />
+  </button>
+  <button type="button" class="project-card">
+    <div class="thumb"><img src="/img/AIAdsLoop.png" alt="" /></div>
+    <span class="title">GenAI campaign visuals at scale</span>
+    <div class="project-details">
+      <p>Used open-source Stable Diffusion models with fine-tuned LoRAs to generate large batches of static marketing images aligned with brand identity (e.g., color, vibe, style). Project in collaboration with Inect.</p>
     </div>
-    <div>
-      <p><strong>GenAI campaign visuals at scale</strong><br/>
-      Used open-source Stable Diffusion models with fine-tuned LoRAs to generate large batches of static marketing images aligned with brand identity (e.g., color, vibe, style). Project in collaboration with Inect.</p>
+  </button>
+  <button type="button" class="project-card">
+    <div class="thumb"><img src="/img/loops.jpg" alt="" /></div>
+    <span class="title">Search-based product recommendations</span>
+    <div class="project-details">
+      <p>Developed a recommendations engine leveraging a fine-tuned OpenAI model to match user queries to the relevant product, bypassing rigid use-case selection. Resulted in higher conversion rates.</p>
     </div>
-  </div>
-
-  <div style="flex: 0 0 45%; display: flex; flex-direction: column; gap: 8px;">
-    <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-      <img src="/img/loops.jpg" style="width: 100%; height: 100%; object-fit: cover;" />
+  </button>
+  <button type="button" class="project-card">
+    <div class="thumb"><img src="/img/topictags.jpg" alt="" /></div>
+    <span class="title">Auto-tagging of sentiment & topics in customer data</span>
+    <div class="project-details">
+      <p>Built a classification pipeline using fine-tuned OpenAI model to auto-tag sentiment & topics in customer reviews and support interactions. Enabled faster, more consistent insights for decision-making across business teams.</p>
     </div>
-    <div>
-      <p><strong>Search-based product recommendations</strong><br/>
-      Developed a recommendations engine leveraging a fine-tuned OpenAI model to match user queries to the relevant product, bypassing rigid use-case selection. Resulted in higher conversion rates.</p>
+  </button>
+  <button type="button" class="project-card">
+    <div class="thumb"><img src="/img/teamwork.png" alt="" /></div>
+    <span class="title">Generative ideation for Creative teams</span>
+    <div class="project-details">
+      <p>Built a GenAI toolchain to assist marketers with ad concepting, variant briefings, and creative angles. Prompted on brand tone and audience profiles to reduce campaign development time & increase ideation throughput.</p>
     </div>
-  </div>
-
-  <div style="flex: 0 0 45%; display: flex; flex-direction: column; gap: 8px;">
-    <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-      <img src="/img/topictags.jpg" style="width: 100%; height: 100%; object-fit: cover;" />
-    </div>
-    <div>
-      <p><strong>Auto-tagging of sentiment & topics in customer data</strong><br/>
-      Built a classification pipeline using fine-tuned OpenAI model to auto-tag sentiment & topics in customer reviews and support interactions. Enabled faster, more consistent insights for decision-making across business teams.</p>
-    </div>
-  </div>
-
-  <div style="flex: 0 0 45%; display: flex; flex-direction: column; gap: 8px;">
-    <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-      <img src="/img/teamwork.png" style="width: 100%; height: 100%; object-fit: cover;" />
-    </div>
-    <div>
-      <p><strong>Generative ideation for Creative teams</strong><br/>
-      Built a GenAI toolchain to assist marketers with ad concepting, variant briefings, and creative angles. Prompted on brand tone and audience profiles to reduce campaign development time & increase ideation throughput.</p>
-    </div>
-  </div>
-
+  </button>
 </div>
+
+<dialog id="project-dialog">
+  <button type="button" class="close-btn" aria-label="Close">&times;</button>
+  <div id="project-dialog-content"></div>
+</dialog>
+
+<script>
+  (function () {
+    var dialog = document.getElementById('project-dialog');
+    var content = document.getElementById('project-dialog-content');
+    document.querySelectorAll('.project-card').forEach(function (card) {
+      card.addEventListener('click', function () {
+        content.innerHTML =
+          '<h3>' + card.querySelector('.title').innerHTML + '</h3>' +
+          card.querySelector('.project-details').innerHTML;
+        dialog.showModal();
+      });
+    });
+    dialog.querySelector('.close-btn').addEventListener('click', function () { dialog.close(); });
+    // click on backdrop closes
+    dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+  })();
+</script>
 
 <br/>
 
