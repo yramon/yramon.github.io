@@ -9,4 +9,34 @@
   p, li, a, span, button, dialog {
     font-family: "DM Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   }
+
+  /* Affiliation logos below the profile picture */
+  .affiliations {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .affiliations a:hover, .affiliations a:focus { font-weight: normal; }
+  .affiliations img {
+    height: 24px;
+    width: auto;
+    display: block;
+  }
+  .affiliations img.ams-logo {
+    height: 30px;
+  }
 </style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var picture = document.querySelector('header img');
+    if (!picture) return;
+    var row = document.createElement('div');
+    row.className = 'affiliations';
+    row.innerHTML =
+      '<a href="https://ml6.eu" target="_blank" rel="noopener"><img src="/img/ML6_logo.svg" alt="ML6" /></a>' +
+      '<a href="https://www.antwerpmanagementschool.be" target="_blank" rel="noopener"><img class="ams-logo" src="/img/AMS_logo.png" alt="Antwerp Management School" /></a>';
+    picture.insertAdjacentElement('afterend', row);
+  });
+</script>
