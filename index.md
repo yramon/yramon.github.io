@@ -5,7 +5,7 @@ title: About me
 
 ## About me
 
-I'm currently working as ML Engineer at ML6. Also, I am teaching the course 'Data Science for Business' at the Antwerp Management School as part of the Master in Management program.
+I'm currently working as ML Engineer at ML6, and I am teaching the course 'Data Science for Business' at the Antwerp Management School as part of the Master in Management program.
 
 Previously, I worked as AI Engineer at Loop Earplugs (2024-26), and as consultant at QuantumBlack (2022-24), where I've been designing and implementing advanced analytics solutions across various industries, topics, and countries.
 
