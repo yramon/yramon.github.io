@@ -17,23 +17,28 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
 ## Project Highlights
 
 <style>
-  .project-grid { display: flex; flex-wrap: wrap; gap: 32px; justify-content: center; align-items: flex-start; }
-  .project-card { flex: 0 0 45%; cursor: pointer; text-align: center; background: none; border: 0; padding: 0; font: inherit; color: inherit; }
-  .project-card .thumb { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; }
+  .project-grid { display: flex; flex-wrap: wrap; gap: 24px 16px; justify-content: center; align-items: flex-start; }
+  .project-card { flex: 0 0 30%; cursor: pointer; text-align: center; background: none; border: 0; padding: 0; font: inherit; color: inherit; }
+  .project-card .thumb { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.12); }
   .project-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
   .project-card:hover img, .project-card:focus-visible img { transform: scale(1.05); }
-  .project-card .title { display: block; margin-top: 8px; font-weight: bold; }
+  .project-card .title { display: block; margin-top: 10px; font-size: 17px; font-weight: bold; line-height: 1.25; color: #222; }
+  .project-card .more { display: block; margin-top: 6px; font-size: 12px; color: #267CB9; }
+  .project-card:hover .title, .project-card:focus-visible .title { color: #267CB9; text-decoration: underline; }
+  .project-card:hover .more, .project-card:focus-visible .more { text-decoration: underline; }
+  .project-card:focus-visible { outline: 2px solid #267CB9; outline-offset: 4px; border-radius: 8px; }
   .project-details { display: none; }
   #project-dialog { max-width: 560px; width: 90%; border: 0; border-radius: 10px; padding: 24px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
   #project-dialog::backdrop { background: rgba(0,0,0,.55); }
   #project-dialog .close-btn { float: right; font-size: 28px; line-height: 1; background: none; border: 0; cursor: pointer; }
-  @media (max-width: 600px) { .project-card { flex: 0 0 100%; } }
+  @media (max-width: 600px) { .project-card { flex: 0 0 45%; } }
 </style>
 
 <div class="project-grid">
   <button type="button" class="project-card">
     <div class="thumb"><img src="/img/demand.png" alt="" /></div>
     <span class="title">AI-driven demand & supply planning</span>
+    <span class="more">Click for details →</span>
     <div class="project-details">
       <p>Contributed to QuantumBlack's Frontline.ai module, an integrated demand & supply planning engine using time-series forecasting & optimization. Applied this solution across industries, from call center planning to energy tank maintenance.</p>
     </div>
@@ -41,6 +46,7 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
   <button type="button" class="project-card">
     <div class="thumb"><img src="/img/Calls.png" alt="" /></div>
     <span class="title">Service-level-aware workforce optimization</span>
+    <span class="more">Click for details →</span>
     <div class="project-details">
       <p>Implemented service-level constraints (e.g. average wait time &lt; 60 sec) in an optimization model for workforce planning. Integrated into QuantumBlack's Frontline.ai package.</p>
       <a href="https://www.mckinsey.com/capabilities/quantumblack/labs/our-products" target="_blank">Read more about Frontline.ai →</a>
@@ -49,6 +55,7 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
   <button type="button" class="project-card">
     <div class="thumb"><img src="/img/AIAdsLoop.png" alt="" /></div>
     <span class="title">GenAI campaign visuals at scale</span>
+    <span class="more">Click for details →</span>
     <div class="project-details">
       <p>Used open-source Stable Diffusion models with fine-tuned LoRAs to generate large batches of static marketing images aligned with brand identity (e.g., color, vibe, style). Project in collaboration with Inect.</p>
     </div>
@@ -56,6 +63,7 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
   <button type="button" class="project-card">
     <div class="thumb"><img src="/img/loops.jpg" alt="" /></div>
     <span class="title">Search-based product recommendations</span>
+    <span class="more">Click for details →</span>
     <div class="project-details">
       <p>Developed a recommendations engine leveraging a fine-tuned OpenAI model to match user queries to the relevant product, bypassing rigid use-case selection. Resulted in higher conversion rates.</p>
     </div>
@@ -63,6 +71,7 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
   <button type="button" class="project-card">
     <div class="thumb"><img src="/img/topictags.jpg" alt="" /></div>
     <span class="title">Auto-tagging of sentiment & topics in customer data</span>
+    <span class="more">Click for details →</span>
     <div class="project-details">
       <p>Built a classification pipeline using fine-tuned OpenAI model to auto-tag sentiment & topics in customer reviews and support interactions. Enabled faster, more consistent insights for decision-making across business teams.</p>
     </div>
@@ -70,6 +79,7 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
   <button type="button" class="project-card">
     <div class="thumb"><img src="/img/teamwork.png" alt="" /></div>
     <span class="title">Generative ideation for Creative teams</span>
+    <span class="more">Click for details →</span>
     <div class="project-details">
       <p>Built a GenAI toolchain to assist marketers with ad concepting, variant briefings, and creative angles. Prompted on brand tone and audience profiles to reduce campaign development time & increase ideation throughput.</p>
     </div>
