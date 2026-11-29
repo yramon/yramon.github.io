@@ -37,7 +37,7 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
 <div class="project-grid">
   <button type="button" class="project-card">
     <div class="thumb"><img src="/img/demand.png" alt="" /></div>
-    <span class="title">AI-driven demand & supply planning</span>
+    <span class="title">Demand forecasting & supply planning</span>
     <span class="more">Click for details →</span>
     <div class="project-details">
       <p>Contributed to QuantumBlack's Frontline.ai module, an integrated demand & supply planning engine using time-series forecasting & optimization. Applied this solution across industries, from call center planning to energy tank maintenance.</p>
@@ -62,7 +62,7 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
   </button>
   <button type="button" class="project-card">
     <div class="thumb"><img src="/img/loops.jpg" alt="" /></div>
-    <span class="title">Search-based product recommendations</span>
+    <span class="title">Semantic search recommendations</span>
     <span class="more">Click for details →</span>
     <div class="project-details">
       <p>Developed a recommendations engine leveraging a fine-tuned OpenAI model to match user queries to the relevant product, bypassing rigid use-case selection. Resulted in higher conversion rates.</p>
@@ -78,7 +78,7 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
   </button>
   <button type="button" class="project-card">
     <div class="thumb"><img src="/img/teamwork.png" alt="" /></div>
-    <span class="title">Generative ideation for Creative teams</span>
+    <span class="title">Generative ideation for creative teams</span>
     <span class="more">Click for details →</span>
     <div class="project-details">
       <p>Built a GenAI toolchain to assist marketers with ad concepting, variant briefings, and creative angles. Prompted on brand tone and audience profiles to reduce campaign development time & increase ideation throughput.</p>
