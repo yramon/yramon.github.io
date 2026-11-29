@@ -34,6 +34,21 @@
   .affiliations img.ams-logo {
     height: 30px;
   }
+  /* Second row of affiliations, directly below the first */
+  .affiliations + .affiliations {
+    margin-top: 8px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .affiliations img.loop-logo {
+    height: 26px;
+  }
+  .affiliations img.mck-logo {
+    height: 22px;
+  }
+  .affiliations img.fwo-logo {
+    height: 26px;
+  }
 </style>
 
 <script>
@@ -46,5 +61,13 @@
       '<a href="https://ml6.eu" target="_blank" rel="noopener"><img src="/img/ML6_logo.svg" alt="ML6" /></a>' +
       '<a href="https://www.antwerpmanagementschool.be" target="_blank" rel="noopener"><img class="ams-logo" src="/img/AMS_logo.png" alt="Antwerp Management School" /></a>';
     picture.insertAdjacentElement('afterend', row);
+
+    var row2 = document.createElement('div');
+    row2.className = 'affiliations';
+    row2.innerHTML =
+      '<a href="https://loopearplugs.com" target="_blank" rel="noopener"><img class="loop-logo" src="/img/8e884b86-1e6c-4033-96ea-a0f11c3fc55a.png" alt="Loop Earplugs" /></a>' +
+      '<a href="https://www.mckinsey.com/capabilities/quantumblack" target="_blank" rel="noopener"><img class="mck-logo" src="/img/McK_QuantumBlack_Logo_RGB_DeepBlue.original.png" alt="QuantumBlack, AI by McKinsey" /></a>' +
+      '<a href="https://www.fwo.be/en/the-fwo/" target="_blank" rel="noopener"><img class="fwo-logo" src="/img/fwo_logo_web_4.png" alt="Research Foundation Flanders (FWO)" /></a>';
+    row.insertAdjacentElement('afterend', row2);
   });
 </script>
