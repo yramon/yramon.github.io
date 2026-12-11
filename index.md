@@ -7,11 +7,11 @@ title: About me
 
 I'm an AI Engineer at ML6, and I teach "Data Science for Business" in the Master in Management at Antwerp Management School.
 
-I love designing and building data & AI solutions that make businesses run better. I hold a PhD in Data Science with a focus on explainable AI, and I bring 5+ years of hands-on industry experience from technology consulting (ML6; QuantumBlack by McKinsey) and a fast-growing e-commerce scale-up (Loop Earplugs).
+I love designing and building data & AI solutions that make businesses run better. I hold a PhD in Data Science with a focus on explainable AI, and I bring 5+ years of hands-on industry experience from technology consulting (ML6 & QuantumBlack) and a fast-growing e-commerce scale-up (Loop Earplugs).
 
 My work focuses on AI in customer experience (CX). CX covers every touchpoint a customer has with a business, from marketing and sales to product use and support, and it shapes how customers see and feel about the brand. I've delivered AI × CX projects in applied research, at QuantumBlack, at Loop, and now at ML6. Check out the full portfolio below.
 
-## Project Highlights
+## Portfolio in AI x Customer Experience
 
 <style>
   .project-grid { display: flex; flex-wrap: wrap; gap: 24px 16px; justify-content: center; align-items: flex-start; }
@@ -109,9 +109,9 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
 <br/>
 
 ## Teaching
-* 2025 - present: Lecturer of the course "Data Science for Business" to students of the Master in Management program at the Antwerp Management School (Belgium).
+* 2025-present: Lecturer of the course "Data Science for Business" to students of the Master in Management program at the Antwerp Management School (Belgium).
   
-* 2022 - 2025: Guest lecturer 'AI for Everyone: Demystifying Artificial Intelligence' at the Master's course Business Contracts & Technology of Prof. Jan Blockx (Faculty of Law, University of Antwerp, Belgium). Find the presentation [here](https://yramon.github.io/files/06052024-GastlesBCT-IntroductionAI_vS.pdf){:target="_blank"}.
+* 2022-25: Guest lecturer 'AI for Everyone: Demystifying Artificial Intelligence' at the Master's course Business Contracts & Technology of Prof. Jan Blockx (Faculty of Law, University of Antwerp, Belgium). Find the presentation [here](https://yramon.github.io/files/06052024-GastlesBCT-IntroductionAI_vS.pdf){:target="_blank"}.
 
 * 2022-24: Ambassador of [Women in Data Science](https://www.widsconference.org/){:target="_blank"}. More information about WiDS Belgium [here](https://www.womenindatascience.be/){:target="_blank"}.
 
@@ -119,21 +119,14 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
 
 ## Research
 
-<div class="social-links">
-  <a href="https://scholar.google.com/citations?user=CSPx20wAAAAJ" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
-    Google Scholar
-  </a>
-</div>
+* **Implications of Cloaking Digital Footprints for Privacy and Personalization.** (2023). Sofie Goethals, Sandra Matz, Foster Provost, David Martens and Yanou Ramon. Working paper available [here](https://arxiv.org/pdf/2312.15000.pdf){:target="_blank"}.
 
-* Implications of Cloaking Digital Footprints for Privacy and Personalization. (2023). Sofie Goethals, Sandra Matz, Foster Provost, David Martens and Yanou Ramon. Working paper available [here](https://arxiv.org/pdf/2312.15000.pdf){:target="_blank"}.
+* **Explainable AI for Psychological Profiling from Behavioral Data: An Application to Big Five Personality Predictions from Financial Transaction Records.** (2021). Yanou Ramon, R.A. Farrokhnia, Sandra C. Matz, and David Martens. *Information*, 12(12), 518. Available [online](https://www.mdpi.com/2078-2489/12/12/518){:target="_blank"}.
 
-* Explainable AI for Psychological Profiling from Behavioral Data: An Application to Big Five Personality Predictions from Financial Transaction Records. (2021). Yanou Ramon, R.A. Farrokhnia, Sandra C. Matz, and David Martens. *Information*, 12(12), 518. Available [online](https://www.mdpi.com/2078-2489/12/12/518){:target="_blank"}.
+* **Can Metafeatures Help Improve Explanations of Prediction Models When Using Behavioral and Textual Data?** (2021). Yanou Ramon, David Martens, Theodoros Evgeniou and Stiene Praet. *Machine Learning*. Available [online](https://link.springer.com/article/10.1007/s10994-021-05981-0#citeas){:target="_blank"}. Full pdf available [here](https://link.springer.com/epdf/10.1007/s10994-021-05981-0?sharing_token=UhikrL5fVbTRkaJgjAoBqfe4RwlQNchNByi7wbcMAY4mMt6gxPSxKCKd9BPYQSuf5zLQYhUV1_adBGWxA1RnGB2SMPSPUzkwPISe7XrHEEAgiVVMuLTJADQUV2_xN9kkojNrF7fIEXJhg9l2O-cfwyFGmQnOh5JEucBJimZ0c_Y%3D){:target="_blank"}.  
 
-* Can Metafeatures Help Improve Explanations of Prediction Models When Using Behavioral and Textual Data? (2021). Yanou Ramon, David Martens, Theodoros Evgeniou and Stiene Praet. *Machine Learning*. Available [online](https://link.springer.com/article/10.1007/s10994-021-05981-0#citeas){:target="_blank"}. Full pdf available [here](https://link.springer.com/epdf/10.1007/s10994-021-05981-0?sharing_token=UhikrL5fVbTRkaJgjAoBqfe4RwlQNchNByi7wbcMAY4mMt6gxPSxKCKd9BPYQSuf5zLQYhUV1_adBGWxA1RnGB2SMPSPUzkwPISe7XrHEEAgiVVMuLTJADQUV2_xN9kkojNrF7fIEXJhg9l2O-cfwyFGmQnOh5JEucBJimZ0c_Y%3D){:target="_blank"}.  
+* **A Comparison of Instance-level Counterfactual Explanation Algorithms for Behavioral and Textual Data: SEDC, LIME-C and SHAP-C.** (2020). Yanou Ramon, David Martens, Foster Provost, and Theodoros Evgeniou. *Advances in Data Analysis and Classification*. Available [online](https://link.springer.com/article/10.1007/s11634-020-00418-3){:target="_blank"}. Full pdf available [here](https://rdcu.be/b6HCl){:target="_blank"}. 
 
-* A Comparison of Instance-level Counterfactual Explanation Algorithms for Behavioral and Textual Data: SEDC, LIME-C and SHAP-C. (2020). Yanou Ramon, David Martens, Foster Provost, and Theodoros Evgeniou. *Advances in Data Analysis and Classification*. Available [online](https://link.springer.com/article/10.1007/s11634-020-00418-3){:target="_blank"}. Full pdf available [here](https://rdcu.be/b6HCl){:target="_blank"}. 
+* **Deep Learning on Big, Sparse, Behavioral Data.** (2019). <br/>Sofie De Cnudde, Yanou Ramon, David Martens, and Foster Provost.<br/> *Big Data*, 7(4), p.286-307. Available [online](https://www.liebertpub.com/doi/abs/10.1089/big.2019.0095){:target="_blank"}. Full pdf available [here](https://www.researchgate.net/publication/338091651_Deep_Learning_on_Big_Sparse_Behavioral_Data){:target="_blank"}.
 
-* Deep Learning on Big, Sparse, Behavioral Data. (2019). <br/>Sofie De Cnudde, Yanou Ramon, David Martens, and Foster Provost.<br/> *Big Data*, 7(4), p.286-307. Available [online](https://www.liebertpub.com/doi/abs/10.1089/big.2019.0095){:target="_blank"}. Full pdf available [here](https://www.researchgate.net/publication/338091651_Deep_Learning_on_Big_Sparse_Behavioral_Data){:target="_blank"}.
-
-* Understanding Consumer Preferences for Explanations Generated by XAI Algorithms. (2021). Yanou Ramon, Tom Vermeire, Olivier Toubia, David Martens and Theodoros Evgeniou. Working paper available [here](https://arxiv.org/abs/2107.02624){:target="_blank"}.
+* **Understanding Consumer Preferences for Explanations Generated by XAI Algorithms.** (2021). Yanou Ramon, Tom Vermeire, Olivier Toubia, David Martens and Theodoros Evgeniou. Working paper available [here](https://arxiv.org/abs/2107.02624){:target="_blank"}.
