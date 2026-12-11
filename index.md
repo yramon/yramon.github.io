@@ -5,31 +5,11 @@ title: About me
 
 ## About me
 
-I'm currently working as AI Engineer at ML6, and I am teaching the course "Data Science for Business" at the Antwerp Management School as part of the Master in Management program.
+I love designing and building data & AI solutions that make businesses run better. I hold a PhD in Data Science with a focus on explainable AI, and I bring 5+ years of hands-on industry experience from technology consulting (ML6, QuantumBlack by McKinsey) and a fast-growing e-commerce scale-up (Loop Earplugs).
 
-Previously, I worked as AI Engineer at Loop Earplugs (2024-26), and as consultant at QuantumBlack (2022-24), where I've been designing and implementing Data & AI solutions across different business domains.
+Today, I'm an AI Engineer at ML6, and I teach "Data Science for Business" in the Master in Management at Antwerp Management School.
 
-Before gaining industry experience, I've obtained my PhD in Data Science from the University of Antwerp (fellowship granted by the [Research Foundation-Flanders](https://www.fwo.be/en/the-fwo/){:target="_blank"}), with [Prof. David Martens](https://www.uantwerpen.be/nl/personeel/david-martens/){:target="_blank"} as my supervisor. In my research, I've contributed to the field of Explainable AI by developing new methods to explain black-box AI models that are trained on big human behavioral data (think of web browsing data, GPS locations, financial transactions, social media data,...).
-
-My work focuses mostly on AI in Customer Experience (CX). CX is the sum of all touchpoints a customer has with a business, from marketing and sales to product use and support. It ultimately shapes how customers perceive and feel about a brand. My experience is built on AI x CX projects across applied research, McKinsey, Loop, and now ML6. Check out the full portfolio below.
-
-<style>
-  .social-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 8px; }
-  .social-links a { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border: 1px solid #267CB9; border-radius: 999px; font-size: 14px; color: #267CB9; text-decoration: none; transition: background .2s, color .2s; }
-  .social-links a:hover, .social-links a:focus-visible { background: #267CB9; color: #fff; }
-  .social-links svg { width: 16px; height: 16px; fill: currentColor; }
-</style>
-
-<div class="social-links">
-  <a href="https://scholar.google.com/citations?user=CSPx20wAAAAJ" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
-    Google Scholar
-  </a>
-  <a href="https://www.linkedin.com/in/yanou-ramon-aa2b1ab3/" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.928 1.637-1.9 3.37-1.9 3.601 0 4.267 2.37 4.267 4.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-    LinkedIn
-  </a>
-</div>
+My work focuses on AI in customer experience (CX). CX covers every touchpoint a customer has with a business, from marketing and sales to product use and support, and it shapes how customers see and feel about the brand. I've delivered AI × CX projects in applied research, at QuantumBlack, at Loop, and now at ML6. Browse the full portfolio below.
 
 ## Project Highlights
 
@@ -138,6 +118,13 @@ My work focuses mostly on AI in Customer Experience (CX). CX is the sum of all t
 * 2018-22: Teaching assistant of 'Data Mining', 'Ethics in Data Science', 'Case studies & trends in Data Mining', and 'Data Engineering' ([Major Data Science](https://www.uantwerpen.be/en/research-groups/applied-data-mining/education/){:target="_blank"}, University of Antwerp, Belgium). Responsible for the Python tutorials and the Data Science Challenge in collaboration with AXA Insurance.
 
 ## Research
+
+<div class="social-links">
+  <a href="https://scholar.google.com/citations?user=CSPx20wAAAAJ" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+    Google Scholar
+  </a>
+</div>
 
 * Implications of Cloaking Digital Footprints for Privacy and Personalization. (2023). Sofie Goethals, Sandra Matz, Foster Provost, David Martes and Yanou Ramon. Working paper available [here](https://arxiv.org/pdf/2312.15000.pdf){:target="_blank"}.
 
