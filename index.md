@@ -11,7 +11,7 @@ I love designing and building data & AI solutions that make businesses run bette
 
 My work focuses on AI in customer experience (CX). CX covers every touchpoint a customer has with a business, from marketing and sales to product use and support, and it shapes how customers see and feel about the brand. I've delivered AI × CX projects in applied research, at QuantumBlack, at Loop Earplugs, and now at ML6. Check out the full portfolio below.
 
-## Portfolio
+## Project portfolio: AI x Customer Experience
 
 <!--
   AI x CX projects along the customer journey.
@@ -108,7 +108,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
   .journey-project .logo-qb { height: 13px; }
   .journey-project .logo-ml6 { height: 10px; }
   .journey-project .logo-text { flex: none; font-size: 10px; font-weight: bold; color: #555; }
-  .journey-hint { margin: 0 0 12px; font-size: 12px; color: #777; }
+  .journey-hint { margin: 0 0 24px; font-size: 12px; color: #777; }
   .project-details { display: none; }
   /* Phones: fit the 5 stages on screen without sideways scrolling */
   @media (max-width: 600px) {
