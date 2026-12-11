@@ -7,11 +7,11 @@ title: About me
 
 I'm an AI Engineer at ML6, and I teach "Data Science for Business" in the Master in Management at Antwerp Management School.
 
-I love designing and building data & AI solutions that make businesses run better. I hold a PhD in Data Science with a focus on explainable AI, and I bring 5+ years of hands-on industry experience from technology consulting (ML6 & QuantumBlack) and a fast-growing e-commerce scale-up (Loop Earplugs).
+I love designing and building data & AI solutions that make businesses run better. I hold a PhD in Data Science with a focus on explainable AI, and I bring 5+ years of hands-on industry experience from technology consulting and a fast-growing e-commerce scale-up.
 
 My work focuses on AI in customer experience (CX). CX covers every touchpoint a customer has with a business, from marketing and sales to product use and support, and it shapes how customers see and feel about the brand. I've delivered AI × CX projects in applied research, at QuantumBlack, at Loop, and now at ML6. Check out the full portfolio below.
 
-## Portfolio in AI x Customer Experience
+## Portfolio
 
 <style>
   .project-grid { display: flex; flex-wrap: wrap; gap: 24px 16px; justify-content: center; align-items: flex-start; }
@@ -109,13 +109,13 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
 <br/>
 
 ## Teaching
-* 2025-present: **Lecturer of the course "Data Science for Business"** to students of the Master in Management program at the Antwerp Management School (Belgium).
+* **2025-present: Lecturer of the course "Data Science for Business"** to students of the Master in Management program at the Antwerp Management School.
   
-* 2022-25: **Guest lecturer "AI for Everyone: Demystifying Artificial Intelligence"** at the Master's course Business Contracts & Technology of Prof. Jan Blockx (Faculty of Law, University of Antwerp, Belgium). Find the presentation [here](https://yramon.github.io/files/06052024-GastlesBCT-IntroductionAI_vS.pdf){:target="_blank"}.
+* **2022-25: Guest lecturer "AI for Everyone: Demystifying Artificial Intelligence"** at the Master's course Business Contracts & Technology of Prof. Jan Blockx (Faculty of Law, University of Antwerp). Find the presentation [here](https://yramon.github.io/files/06052024-GastlesBCT-IntroductionAI_vS.pdf){:target="_blank"}.
 
-* 2022-24: **Ambassador of [Women in Data Science](https://www.widsconference.org/){:target="_blank"}**. More information about WiDS Belgium [here](https://www.womenindatascience.be/){:target="_blank"}.
+* **2022-24: Ambassador of [Women in Data Science](https://www.widsconference.org/){:target="_blank"}**. More information about WiDS Belgium [here](https://www.womenindatascience.be/){:target="_blank"}.
 
-* 2018-22: **Teaching assistant** of "Data Mining", "Ethics in Data Science", "Case studies & trends in Data Mining", and "Data Engineering" ([Major Data Science](https://www.uantwerpen.be/en/research-groups/applied-data-mining/education/){:target="_blank"}, University of Antwerp, Belgium).
+* **2018-22: Teaching assistant** of "Data Mining", "Ethics in Data Science", "Case studies & trends in Data Mining", and "Data Engineering" (Major Data Science, University of Antwerp).
 
 ## Research
 
