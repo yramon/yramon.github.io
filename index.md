@@ -13,7 +13,14 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
 
 ## Portfolio
 
+<!-- Overview of AI x CX projects along the customer journey. The CSS crops the empty margins above and below the image. -->
+<div class="portfolio-overview">
+  <img src="/img/Projects-AIxCX-2026.png" alt="AI x CX projects mapped to the customer journey stages Awareness, Consideration, Conversion, Loyalty and Advocacy" />
+</div>
+
 <style>
+  .portfolio-overview { width: 100%; aspect-ratio: 960 / 395; overflow: hidden; margin: 8px 0 32px; }
+  .portfolio-overview img { display: block; width: 100%; margin-top: -7.8%; }
   .project-grid { display: flex; flex-wrap: wrap; gap: 24px 16px; justify-content: center; align-items: flex-start; }
   .project-card { flex: 0 0 30%; cursor: pointer; text-align: center; background: none; border: 0; padding: 0; font: inherit; color: inherit; }
   .project-card .thumb { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.12); }
