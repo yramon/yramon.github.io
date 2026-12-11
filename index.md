@@ -5,7 +5,7 @@ title: About me
 
 ## About me
 
-I'm currently working as ML Engineer at ML6, and I am teaching the course 'Data Science for Business' at the Antwerp Management School as part of the Master in Management program.
+I'm currently working as ML Engineer at ML6, and I am teaching the course "Data Science for Business" at the Antwerp Management School as part of the Master in Management program.
 
 Previously, I worked as AI Engineer at Loop Earplugs (2024-26), and as consultant at QuantumBlack (2022-24), where I've been designing and implementing advanced analytics solutions across various industries, topics, and countries.
 
@@ -112,7 +112,7 @@ Before gaining industry experience, I've obtained my PhD in Data Science from th
 <br/>
 
 ## Teaching
-* 2025 - present: Lecturer of the course 'Data Science for Business' to students of the Master in Management program at the Antwerp Management School (Belgium).
+* 2025 - present: Lecturer of the course "Data Science for Business" to students of the Master in Management program at the Antwerp Management School (Belgium).
   
 * 2022 - 2025: Guest lecturer 'AI for Everyone: Demystifying Artificial Intelligence' at the Master's course Business Contracts & Technology of Prof. Jan Blockx (Faculty of Law, University of Antwerp, Belgium). Find the presentation [here](https://yramon.github.io/files/06052024-GastlesBCT-IntroductionAI_vS.pdf){:target="_blank"}.
 
