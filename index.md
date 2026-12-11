@@ -126,7 +126,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
   </a>
 </div>
 
-* Implications of Cloaking Digital Footprints for Privacy and Personalization. (2023). Sofie Goethals, Sandra Matz, Foster Provost, David Martes and Yanou Ramon. Working paper available [here](https://arxiv.org/pdf/2312.15000.pdf){:target="_blank"}.
+* Implications of Cloaking Digital Footprints for Privacy and Personalization. (2023). Sofie Goethals, Sandra Matz, Foster Provost, David Martens and Yanou Ramon. Working paper available [here](https://arxiv.org/pdf/2312.15000.pdf){:target="_blank"}.
 
 * Explainable AI for Psychological Profiling from Behavioral Data: An Application to Big Five Personality Predictions from Financial Transaction Records. (2021). Yanou Ramon, R.A. Farrokhnia, Sandra C. Matz, and David Martens. *Information*, 12(12), 518. Available [online](https://www.mdpi.com/2078-2489/12/12/518){:target="_blank"}.
 
