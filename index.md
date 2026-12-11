@@ -108,7 +108,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
   .journey-project .logo-qb { height: 13px; }
   .journey-project .logo-ml6 { height: 10px; }
   .journey-project .logo-text { flex: none; font-size: 10px; font-weight: bold; color: #555; }
-  .journey-hint { margin: 0 0 32px; font-size: 12px; color: #777; }
+  .journey-hint { margin: 0 0 12px; font-size: 12px; color: #777; }
   .project-details { display: none; }
   #project-dialog { max-width: 560px; width: 90%; border: 0; border-radius: 10px; padding: 24px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
   #project-dialog::backdrop { background: rgba(0,0,0,.55); }
@@ -124,6 +124,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
   (function () {
     var dialog = document.getElementById('project-dialog');
     var content = document.getElementById('project-dialog-content');
+    document.querySelectorAll('.journey-project').forEach(function (card) {
       card.addEventListener('click', function () {
         content.innerHTML =
           '<h3>' + card.querySelector('.title').innerHTML + '</h3>' +
@@ -136,8 +137,6 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
     dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
   })();
 </script>
-
-<br/>
 
 ## Teaching
 * **2025-present: Lecturer of "Data Science for Business"** to students of the Master in Management program at the Antwerp Management School.
