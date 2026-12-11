@@ -9,7 +9,7 @@ I'm an AI Engineer at ML6, and I teach "Data Science for Business" in the Master
 
 I love designing and building data & AI solutions that make businesses run better. I hold a PhD in Data Science with a focus on explainable AI, and I bring 5+ years of hands-on industry experience from technology consulting and a fast-growing e-commerce scale-up.
 
-My work focuses on AI in customer experience (CX). CX covers every touchpoint a customer has with a business, from marketing and sales to product use and support, and it shapes how customers see and feel about the brand. I've delivered AI × CX projects in applied research, at QuantumBlack, at Loop, and now at ML6. Check out the full portfolio below.
+My work focuses on AI in customer experience (CX). CX covers every touchpoint a customer has with a business, from marketing and sales to product use and support, and it shapes how customers see and feel about the brand. I've delivered AI × CX projects in applied research, at QuantumBlack, at Loop Earplugs, and now at ML6. Check out the full portfolio below.
 
 ## Portfolio
 
@@ -110,9 +110,26 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
   .journey-project .logo-text { flex: none; font-size: 10px; font-weight: bold; color: #555; }
   .journey-hint { margin: 0 0 12px; font-size: 12px; color: #777; }
   .project-details { display: none; }
-  #project-dialog { max-width: 560px; width: 90%; border: 0; border-radius: 10px; padding: 24px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+  /* Phones: fit the 5 stages on screen without sideways scrolling */
+  @media (max-width: 600px) {
+    .journey-grid { min-width: 0; column-gap: 3px; row-gap: 6px; }
+    .journey-col { border-radius: 8px; }
+    .journey-stage { padding: 8px 2px 2px; }
+    .journey-stage strong { margin: 0; font-size: 8.5px; letter-spacing: -.1px; }
+    .journey-stage { font-size: 0; } /* hide the stage descriptions, keep the names */
+    .journey-project { gap: 4px; margin: 0 1px; padding: 4px 7px; border-radius: 12px; font-size: 10px; line-height: 1.25; }
+    .journey-project .logo { height: 11px; }
+    .journey-project .logo-loop { height: 16px; margin: -3px -2px; }
+    .journey-project .logo-qb { height: 10px; }
+    .journey-project .logo-ml6 { height: 8px; }
+    .journey-project .logo-text { font-size: 8.5px; }
+  }
+  #project-dialog { box-sizing: border-box; max-width: 560px; width: 90%; border: 0; border-radius: 10px; padding: 24px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
   #project-dialog::backdrop { background: rgba(0,0,0,.55); }
   #project-dialog .close-btn { float: right; font-size: 28px; line-height: 1; background: none; border: 0; cursor: pointer; }
+  @media (max-width: 600px) {
+    #project-dialog { width: calc(100% - 24px); padding: 18px; }
+  }
 </style>
 
 <dialog id="project-dialog">
