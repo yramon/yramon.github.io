@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -n -E \"^\\\\s*\\(section|header|\\\\.wrapper\\)\\\\s*\\\\{\" -A3 /opt/homebrew/lib/ruby/gems/4.0.0/gems/jekyll-theme-minimal-0.2.0/_sass/jekyll-theme-minimal.scss | grep -E \"section|header|wrapper|width\")",
+      "Read(//opt/homebrew/lib/ruby/gems/4.0.0/gems/jekyll-theme-minimal-0.2.0/_sass/**)",
+      "Bash(ls \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" 2>/dev/null; which chromium 2>/dev/null; echo done)",
+      "Read(//Applications/Google Chrome.app/Contents/MacOS/**)"
+    ]
+  }
+}

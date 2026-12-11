@@ -13,82 +13,107 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
 
 ## Portfolio
 
-<!-- Overview of AI x CX projects along the customer journey. The CSS crops the empty margins above and below the image. -->
-<div class="portfolio-overview">
-  <img src="/img/Projects-AIxCX-2026.png" alt="AI x CX projects mapped to the customer journey stages Awareness, Consideration, Conversion, Loyalty and Advocacy" />
+<!--
+  AI x CX projects along the customer journey.
+  Each project is a button placed with grid-row (its line) and grid-column (start / end stage, 1-6).
+  Clicking a project opens its .project-details in the popup below.
+-->
+<div class="journey">
+  <div class="journey-grid">
+    <div class="journey-col" style="grid-column: 1"></div>
+    <div class="journey-col" style="grid-column: 2"></div>
+    <div class="journey-col" style="grid-column: 3"></div>
+    <div class="journey-col" style="grid-column: 4"></div>
+    <div class="journey-col" style="grid-column: 5"></div>
+
+    <div class="journey-stage" style="grid-column: 1"><strong>Awareness</strong>Making potential customers discover your brand or solution</div>
+    <div class="journey-stage" style="grid-column: 2"><strong>Consideration</strong>Helping prospects evaluate how your offering fits their needs</div>
+    <div class="journey-stage" style="grid-column: 3"><strong>Conversion</strong>Turning interested prospects into paying customers</div>
+    <div class="journey-stage" style="grid-column: 4"><strong>Loyalty</strong>Strengthening customer relationships to drive repeat business</div>
+    <div class="journey-stage" style="grid-column: 5"><strong>Advocacy</strong>Expanding brand reach again through referral, advocacy, or renewed engagement</div>
+
+    <button type="button" class="journey-project" style="grid-row: 2; grid-column: 1 / 4">
+      <img class="logo logo-loop" src="/img/8e884b86-1e6c-4033-96ea-a0f11c3fc55a.png" alt="Loop Earplugs" />
+      <span class="title">Smart product recommendations</span>
+      <div class="project-details">
+        <p>Developed a recommendations engine leveraging a fine-tuned OpenAI model to match user queries to the relevant product, bypassing rigid use-case selection. Resulted in higher conversion rates.</p>
+      </div>
+    </button>
+    <button type="button" class="journey-project" style="grid-row: 2; grid-column: 4 / 6">
+      <img class="logo logo-loop" src="/img/8e884b86-1e6c-4033-96ea-a0f11c3fc55a.png" alt="Loop Earplugs" />
+      <span class="title">Customer support data enrichment</span>
+      <div class="project-details">
+        <p>Built a classification pipeline using fine-tuned OpenAI model to auto-tag sentiment & topics in customer reviews and support interactions. Enabled faster, more consistent insights for decision-making across business teams.</p>
+      </div>
+    </button>
+    <button type="button" class="journey-project" style="grid-row: 3; grid-column: 2 / 5">
+      <img class="logo logo-qb" src="/img/McK_QuantumBlack_Logo_RGB_DeepBlue.original.png" alt="QuantumBlack, AI by McKinsey" />
+      <span class="title">Demand forecasting & Workforce optimization</span>
+      <div class="project-details">
+        <p>Contributed to QuantumBlack's Frontline.ai module, an integrated demand & supply planning engine using time-series forecasting & optimization. Applied this solution across industries, from call center planning to energy tank maintenance.</p>
+      </div>
+    </button>
+    <button type="button" class="journey-project" style="grid-row: 4; grid-column: 1 / 4">
+      <img class="logo logo-loop" src="/img/8e884b86-1e6c-4033-96ea-a0f11c3fc55a.png" alt="Loop Earplugs" />
+      <span class="title">GenAI campaign visuals at scale</span>
+      <div class="project-details">
+        <p>Used open-source Stable Diffusion models with fine-tuned LoRAs to generate large batches of static marketing images aligned with brand identity (e.g., color, vibe, style). Project in collaboration with Inect.</p>
+      </div>
+    </button>
+    <button type="button" class="journey-project" style="grid-row: 4; grid-column: 4 / 6">
+      <span class="logo-text">SaverLife</span>
+      <span class="title">Personality-matched interactions</span>
+      <div class="project-details">
+        <p>TO DO</p>
+      </div>
+    </button>
+    <button type="button" class="journey-project" style="grid-row: 5; grid-column: 1 / 4">
+      <img class="logo logo-loop" src="/img/8e884b86-1e6c-4033-96ea-a0f11c3fc55a.png" alt="Loop Earplugs" />
+      <span class="title">Generative ideation for creative teams</span>
+      <div class="project-details">
+        <p>Built a GenAI toolchain to assist marketers with ad concepting, variant briefings, and creative angles. Prompted on brand tone and audience profiles to reduce campaign development time & increase ideation throughput.</p>
+      </div>
+    </button>
+    <button type="button" class="journey-project" style="grid-row: 6; grid-column: 2 / 5">
+      <img class="logo logo-ml6" src="/img/ML6_logo.svg" alt="ML6" />
+      <span class="title">RAG Assistant for internal knowledge discovery</span>
+      <div class="project-details">
+        <p>TO DO</p>
+      </div>
+    </button>
+  </div>
 </div>
+<p class="journey-hint">Click a project to see the details.</p>
 
 <style>
-  .portfolio-overview { width: 100%; aspect-ratio: 960 / 395; overflow: hidden; margin: 8px 0 32px; }
-  .portfolio-overview img { display: block; width: 100%; margin-top: -7.8%; }
-  .project-grid { display: flex; flex-wrap: wrap; gap: 24px 16px; justify-content: center; align-items: flex-start; }
-  .project-card { flex: 0 0 30%; cursor: pointer; text-align: center; background: none; border: 0; padding: 0; font: inherit; color: inherit; }
-  .project-card .thumb { width: 100%; aspect-ratio: 1 / 1; overflow: hidden; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.12); }
-  .project-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
-  .project-card:hover img, .project-card:focus-visible img { transform: scale(1.05); }
-  .project-card .title { display: block; margin-top: 10px; font-size: 17px; font-weight: bold; line-height: 1.25; color: #222; }
-  .project-card .more { display: block; margin-top: 6px; font-size: 12px; color: #267CB9; }
-  .project-card:hover .title, .project-card:focus-visible .title { color: #267CB9; text-decoration: underline; }
-  .project-card:hover .more, .project-card:focus-visible .more { text-decoration: underline; }
-  .project-card:focus-visible { outline: 2px solid #267CB9; outline-offset: 4px; border-radius: 8px; }
+  .journey { overflow-x: auto; margin: 8px 0 4px; }
+  .journey-grid {
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-rows: auto repeat(5, auto) 0; /* stage headers, 5 project lines, bottom padding */
+    column-gap: 6px; row-gap: 8px; min-width: 480px;
+  }
+  .journey-col { grid-row: 1 / -1; background: #f8f8f8; border: 1px solid #e6e6e6; border-radius: 12px; }
+  .journey-stage { grid-row: 1; padding: 10px 6px 4px; font-size: 10.5px; line-height: 1.35; color: #444; }
+  .journey-stage strong { display: block; margin-bottom: 4px; font-size: 12px; color: #222; text-align: center; }
+  .journey-project {
+    z-index: 1; display: flex; align-items: center; gap: 6px; margin: 0 2px;
+    padding: 4px 10px; background: #fff; border: 1px solid #666; border-radius: 16px;
+    font: inherit; font-size: 11px; line-height: 1.3; color: #222; text-align: left; cursor: pointer;
+    transition: border-color .2s, color .2s, box-shadow .2s;
+  }
+  .journey-project:hover, .journey-project:focus-visible { border-color: #267CB9; color: #267CB9; box-shadow: 0 2px 8px rgba(38,124,185,.25); outline: none; }
+  .journey-project:hover .title, .journey-project:focus-visible .title { text-decoration: underline; }
+  .journey-project .logo { flex: none; height: 14px; width: auto; }
+  .journey-project .logo-loop { height: 20px; margin: -4px -2px; } /* the PNG has wide transparent padding */
+  .journey-project .logo-qb { height: 13px; }
+  .journey-project .logo-ml6 { height: 10px; }
+  .journey-project .logo-text { flex: none; font-size: 10px; font-weight: bold; color: #555; }
+  .journey-hint { margin: 0 0 32px; font-size: 12px; color: #777; }
   .project-details { display: none; }
   #project-dialog { max-width: 560px; width: 90%; border: 0; border-radius: 10px; padding: 24px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
   #project-dialog::backdrop { background: rgba(0,0,0,.55); }
   #project-dialog .close-btn { float: right; font-size: 28px; line-height: 1; background: none; border: 0; cursor: pointer; }
-  @media (max-width: 600px) { .project-card { flex: 0 0 45%; } }
 </style>
-
-<div class="project-grid">
-  <button type="button" class="project-card">
-    <div class="thumb"><img src="/img/demand.png" alt="" /></div>
-    <span class="title">Demand forecasting & supply planning</span>
-    <span class="more">Click for details →</span>
-    <div class="project-details">
-      <p>Contributed to QuantumBlack's Frontline.ai module, an integrated demand & supply planning engine using time-series forecasting & optimization. Applied this solution across industries, from call center planning to energy tank maintenance.</p>
-    </div>
-  </button>
-  <button type="button" class="project-card">
-    <div class="thumb"><img src="/img/Calls.png" alt="" /></div>
-    <span class="title">Service-level-aware workforce optimization</span>
-    <span class="more">Click for details →</span>
-    <div class="project-details">
-      <p>Implemented service-level constraints (e.g. average wait time &lt; 60 sec) in an optimization model for workforce planning. Integrated into QuantumBlack's Frontline.ai package.</p>
-      <a href="https://www.mckinsey.com/capabilities/quantumblack/labs/our-products" target="_blank">Read more about Frontline.ai →</a>
-    </div>
-  </button>
-  <button type="button" class="project-card">
-    <div class="thumb"><img src="/img/AIAdsLoop.png" alt="" /></div>
-    <span class="title">GenAI campaign visuals at scale</span>
-    <span class="more">Click for details →</span>
-    <div class="project-details">
-      <p>Used open-source Stable Diffusion models with fine-tuned LoRAs to generate large batches of static marketing images aligned with brand identity (e.g., color, vibe, style). Project in collaboration with Inect.</p>
-    </div>
-  </button>
-  <button type="button" class="project-card">
-    <div class="thumb"><img src="/img/loops.jpg" alt="" /></div>
-    <span class="title">Semantic search recommendations</span>
-    <span class="more">Click for details →</span>
-    <div class="project-details">
-      <p>Developed a recommendations engine leveraging a fine-tuned OpenAI model to match user queries to the relevant product, bypassing rigid use-case selection. Resulted in higher conversion rates.</p>
-    </div>
-  </button>
-  <button type="button" class="project-card">
-    <div class="thumb"><img src="/img/topictags.jpg" alt="" /></div>
-    <span class="title">Auto-tagging of sentiment & topics in customer data</span>
-    <span class="more">Click for details →</span>
-    <div class="project-details">
-      <p>Built a classification pipeline using fine-tuned OpenAI model to auto-tag sentiment & topics in customer reviews and support interactions. Enabled faster, more consistent insights for decision-making across business teams.</p>
-    </div>
-  </button>
-  <button type="button" class="project-card">
-    <div class="thumb"><img src="/img/teamwork.png" alt="" /></div>
-    <span class="title">Generative ideation for creative teams</span>
-    <span class="more">Click for details →</span>
-    <div class="project-details">
-      <p>Built a GenAI toolchain to assist marketers with ad concepting, variant briefings, and creative angles. Prompted on brand tone and audience profiles to reduce campaign development time & increase ideation throughput.</p>
-    </div>
-  </button>
-</div>
 
 <dialog id="project-dialog">
   <button type="button" class="close-btn" aria-label="Close">&times;</button>
@@ -99,7 +124,6 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
   (function () {
     var dialog = document.getElementById('project-dialog');
     var content = document.getElementById('project-dialog-content');
-    document.querySelectorAll('.project-card').forEach(function (card) {
       card.addEventListener('click', function () {
         content.innerHTML =
           '<h3>' + card.querySelector('.title').innerHTML + '</h3>' +
@@ -116,7 +140,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
 <br/>
 
 ## Teaching
-* **2025-present: Lecturer of the course "Data Science for Business"** to students of the Master in Management program at the Antwerp Management School.
+* **2025-present: Lecturer of "Data Science for Business"** to students of the Master in Management program at the Antwerp Management School.
   
 * **2022-25: Guest lecturer "AI for Everyone: Demystifying Artificial Intelligence"** at the Master's course Business Contracts & Technology of Prof. Jan Blockx (Faculty of Law, University of Antwerp). Find the presentation [here](https://yramon.github.io/files/06052024-GastlesBCT-IntroductionAI_vS.pdf){:target="_blank"}.
 
