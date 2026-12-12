@@ -61,7 +61,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
       </div>
     </button>
     <button type="button" class="journey-project" style="grid-row: 4; grid-column: 4 / 6">
-      <span class="logo-text">SaverLife</span>
+      <img class="logo logo-saverlife" src="/img/saverlife-b772c9bc93d86023a9d15a75ea29bc16c0e75235cb95d9b432dacb9453a4fa43.svg" alt="SaverLife" />
       <span class="title">Personality-matched interactions</span>
       <div class="project-details">
         <p>TO DO</p>
@@ -107,7 +107,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
   .journey-project .logo-loop { height: 20px; margin: -4px -2px; } /* the PNG has wide transparent padding */
   .journey-project .logo-qb { height: 13px; }
   .journey-project .logo-ml6 { height: 10px; }
-  .journey-project .logo-text { flex: none; font-size: 10px; font-weight: bold; color: #555; }
+  .journey-project .logo-saverlife { height: 16px; } /* the wordmark is ~40% of the SVG's height */
   .journey-hint { margin: 0 0 24px; font-size: 12px; color: #777; }
   .project-details { display: none; }
   /* Phones: fit the 5 stages on screen without sideways scrolling */
@@ -122,7 +122,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
     .journey-project .logo-loop { height: 16px; margin: -3px -2px; }
     .journey-project .logo-qb { height: 10px; }
     .journey-project .logo-ml6 { height: 8px; }
-    .journey-project .logo-text { font-size: 8.5px; }
+    .journey-project .logo-saverlife { height: 13px; }
   }
   #project-dialog { box-sizing: border-box; max-width: 560px; width: 90%; border: 0; border-radius: 10px; padding: 24px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
   #project-dialog::backdrop { background: rgba(0,0,0,.55); }
