@@ -32,25 +32,25 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
     <div class="journey-stage" style="grid-column: 4"><strong>Loyalty</strong>Strengthening customer relationships to drive repeat business</div>
     <div class="journey-stage" style="grid-column: 5"><strong>Advocacy</strong>Expanding brand reach again through referral, advocacy, or renewed engagement</div>
 
-    <button type="button" class="journey-project" style="grid-row: 2; grid-column: 1 / 4">
+    <button type="button" class="journey-project" style="grid-row: 2; grid-column: 2 / 5">
+      <img class="logo logo-ml6" src="/img/ML6_logo.svg" alt="ML6" />
+      <span class="title">RAG Assistant for internal knowledge discovery</span>
+      <div class="project-details">
+        <p>TO DO</p>
+      </div>
+    </button>
+    <button type="button" class="journey-project" style="grid-row: 3; grid-column: 1 / 4">
       <img class="logo logo-loop" src="/img/8e884b86-1e6c-4033-96ea-a0f11c3fc55a.png" alt="Loop Earplugs" />
       <span class="title">Smart product recommendations</span>
       <div class="project-details">
         <p>Developed a recommendations engine leveraging a fine-tuned OpenAI model to match user queries to the relevant product, bypassing rigid use-case selection. Resulted in higher conversion rates.</p>
       </div>
     </button>
-    <button type="button" class="journey-project" style="grid-row: 2; grid-column: 4 / 6">
+    <button type="button" class="journey-project" style="grid-row: 3; grid-column: 4 / 6">
       <img class="logo logo-loop" src="/img/8e884b86-1e6c-4033-96ea-a0f11c3fc55a.png" alt="Loop Earplugs" />
       <span class="title">Customer support data enrichment</span>
       <div class="project-details">
         <p>Built a classification pipeline using fine-tuned OpenAI model to auto-tag sentiment & topics in customer reviews and support interactions. Enabled faster, more consistent insights for decision-making across business teams.</p>
-      </div>
-    </button>
-    <button type="button" class="journey-project" style="grid-row: 3; grid-column: 2 / 5">
-      <img class="logo logo-qb" src="/img/McK_QuantumBlack_Logo_RGB_DeepBlue.original.png" alt="QuantumBlack, AI by McKinsey" />
-      <span class="title">Demand forecasting & Workforce optimization</span>
-      <div class="project-details">
-        <p>Contributed to QuantumBlack's Frontline.ai module, an integrated demand & supply planning engine using time-series forecasting & optimization. Applied this solution across industries, from call center planning to energy tank maintenance.</p>
       </div>
     </button>
     <button type="button" class="journey-project" style="grid-row: 4; grid-column: 1 / 4">
@@ -58,13 +58,6 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
       <span class="title">GenAI campaign visuals at scale</span>
       <div class="project-details">
         <p>Used open-source Stable Diffusion models with fine-tuned LoRAs to generate large batches of static marketing images aligned with brand identity (e.g., color, vibe, style). Project in collaboration with Inect.</p>
-      </div>
-    </button>
-    <button type="button" class="journey-project" style="grid-row: 4; grid-column: 4 / 6">
-      <img class="logo logo-saverlife" src="/img/saverlife-b772c9bc93d86023a9d15a75ea29bc16c0e75235cb95d9b432dacb9453a4fa43.svg" alt="SaverLife" />
-      <span class="title">Personality-matched interactions</span>
-      <div class="project-details">
-        <p>TO DO</p>
       </div>
     </button>
     <button type="button" class="journey-project" style="grid-row: 5; grid-column: 1 / 4">
@@ -75,8 +68,15 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
       </div>
     </button>
     <button type="button" class="journey-project" style="grid-row: 6; grid-column: 2 / 5">
-      <img class="logo logo-ml6" src="/img/ML6_logo.svg" alt="ML6" />
-      <span class="title">RAG Assistant for internal knowledge discovery</span>
+      <img class="logo logo-qb" src="/img/McK_QuantumBlack_Logo_RGB_DeepBlue.original.png" alt="QuantumBlack, AI by McKinsey" />
+      <span class="title">Demand forecasting & Workforce optimization</span>
+      <div class="project-details">
+        <p>Contributed to QuantumBlack's Frontline.ai module, an integrated demand & supply planning engine using time-series forecasting & optimization. Applied this solution across industries, from call center planning to energy tank maintenance.</p>
+      </div>
+    </button>
+    <button type="button" class="journey-project" style="grid-row: 7; grid-column: 4 / 6">
+      <img class="logo logo-saverlife" src="/img/saverlife-b772c9bc93d86023a9d15a75ea29bc16c0e75235cb95d9b432dacb9453a4fa43.svg" alt="SaverLife" />
+      <span class="title">Personality-matched interactions</span>
       <div class="project-details">
         <p>TO DO</p>
       </div>
@@ -89,7 +89,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
   .journey { overflow-x: auto; margin: 8px 0 4px; }
   .journey-grid {
     display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
-    grid-template-rows: auto repeat(5, auto) 0; /* stage headers, 5 project lines, bottom padding */
+    grid-template-rows: auto repeat(6, auto) 0; /* stage headers, 6 project lines, bottom padding */
     column-gap: 6px; row-gap: 8px; min-width: 480px;
   }
   .journey-col { grid-row: 1 / -1; background: #f8f8f8; border: 1px solid #e6e6e6; border-radius: 12px; }
