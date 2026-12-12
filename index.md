@@ -13,6 +13,8 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
 
 ## Project portfolio: AI x Customer Experience
 
+Each bar is a project, stretched across the customer journey stages where it had impact.
+
 <!--
   AI x CX projects along the customer journey.
   Each project is a button placed with grid-row (its line) and grid-column (start / end stage, 1-6).
@@ -36,7 +38,7 @@ My work focuses on AI in customer experience (CX). CX covers every touchpoint a 
       <img class="logo logo-ml6" src="/img/ML6_logo.svg" alt="ML6" />
       <span class="title">RAG Assistant for internal knowledge discovery</span>
       <div class="project-details">
-        <p>TO DO</p>
+        <p>Built a retrieval-augmented assistant that answers employee questions from an internal knowledge base, with source citations and no hallucinations. This replaced slow manual searches across handbooks, case files and contracts.</p>
       </div>
     </button>
     <button type="button" class="journey-project" style="grid-row: 3; grid-column: 1 / 4">
