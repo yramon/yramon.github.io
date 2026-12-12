@@ -162,7 +162,7 @@ Each bar represents a project and spans the customer journey stages it impacted.
   
 * **2022-25: Guest lecturer "AI for Everyone: Demystifying Artificial Intelligence"** at the Master's course Business Contracts & Technology of Prof. Jan Blockx (Faculty of Law, University of Antwerp). Find the presentation [here](https://yramon.github.io/files/06052024-GastlesBCT-IntroductionAI_vS.pdf){:target="_blank"}.
 
-* **2022-24: Ambassador of [Women in Data Science](https://www.widsconference.org/){:target="_blank"}**. More information about WiDS Belgium [here](https://www.womenindatascience.be/){:target="_blank"}.
+* **2022-24: Ambassador of Women in Data Science**. More information [here](https://www.womenindatascience.be/){:target="_blank"}.
 
 * **2018-22: Teaching assistant** of "Data Mining", "Ethics in Data Science", "Case studies & trends in Data Mining", and "Data Engineering" (Major Data Science, University of Antwerp).
 
