@@ -7,9 +7,9 @@ title: About me
 
 I'm an AI Engineer at ML6, and I teach "Data Science for Business" in the Master in Management at Antwerp Management School.
 
-I love designing and building data & AI solutions that make businesses run better. I hold a PhD in Data Science with a focus on explainable AI, and I bring 5+ years of hands-on industry experience from technology consulting and a fast-growing e-commerce scale-up.
+I **love designing and building data & AI solutions that make businesses run better**. I hold a PhD in Data Science with a focus on explainable AI, and I bring **5+ years of hands-on industry experience** from technology consulting and a fast-growing e-commerce scale-up.
 
-My work focuses on AI in customer experience (CX). CX covers every touchpoint a customer has with a business, from marketing and sales to product use and support, and it shapes how customers see and feel about the brand. I've delivered AI × CX projects in applied research, at QuantumBlack, at Loop Earplugs, and now at ML6. Check out the full portfolio below.
+My work **focuses on AI in customer experience (CX)**. CX covers every touchpoint a customer has with a business, from marketing and sales to product use and support, and it shapes how customers see and feel about the brand. I've delivered AI × CX projects in applied research, at QuantumBlack, at Loop Earplugs, and now at ML6. Check out the full portfolio below.
 
 ## Project portfolio: AI x Customer Experience
 
