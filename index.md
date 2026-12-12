@@ -5,9 +5,9 @@ title: About me
 
 ## About me
 
-I'm an AI Engineer at ML6, and I teach "Data Science for Business" in the Master in Management at Antwerp Management School.
+I'm an **AI Engineer at ML6**, and I teach **"Data Science for Business" in the Master in Management** at Antwerp Management School.
 
-I **love designing and building data & AI solutions that make businesses run better**. I hold a PhD in Data Science with a focus on explainable AI, and I bring **5+ years of hands-on industry experience** from technology consulting and a fast-growing e-commerce scale-up.
+**I love designing and building data & AI solutions that make businesses run better**. I hold a PhD in Data Science with a focus on explainable AI, and I bring **5+ years of hands-on industry experience** from technology consulting and a fast-growing e-commerce scale-up.
 
 My work **focuses on AI in customer experience (CX)**. CX covers every touchpoint a customer has with a business, from marketing and sales to product use and support, and it shapes how customers see and feel about the brand. I've delivered AI × CX projects in applied research, at QuantumBlack, at Loop Earplugs, and now at ML6. Check out the full portfolio below.
 
@@ -80,7 +80,7 @@ Each bar is a project, stretched across the customer journey stages where it had
       <img class="logo logo-saverlife" src="/img/saverlife-b772c9bc93d86023a9d15a75ea29bc16c0e75235cb95d9b432dacb9453a4fa43.svg" alt="SaverLife" />
       <span class="title">Personality-matched interactions</span>
       <div class="project-details">
-        <p>TO DO</p>
+        <p>Built a prediction engine that infers personality traits from transaction data. Its predictions drive personality-matched incentives and messaging that help users save money more effectively.</p>
       </div>
     </button>
   </div>
